@@ -1,1 +1,8 @@
-{"showTimers": false, "groupBy": "status"}
+{
+  "showTimers": true,
+  "groupBy": "priority",
+  "warnings": [
+    5,
+    15
+  ]
+}
